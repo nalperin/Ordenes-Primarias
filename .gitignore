@@ -1,0 +1,7 @@
+# Repositorio de PUBLICACIÓN: solo se sube el informe (docs/index.html).
+# Todo lo demás (Excel de Input/, Output/, código, logs) queda solo en esta PC.
+/*
+!/.gitignore
+!/docs/
+/docs/*
+!/docs/index.html
